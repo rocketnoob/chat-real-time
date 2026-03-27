@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Chat em Tempo Real - Socket.io</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💬 Chat em Tempo Real</h1>
+            <p>Abra <strong>DUAS abas</strong> e converse!</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="messages" class="messages"></div>
+            <form id="form" class="form">
+                <input id="input" autocomplete="off" placeholder="Digite sua mensagem..." />
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <div class="status">
+            <span id="status">Conectando...</span>
+        </div>
+    </div>
+
+    <!-- Socket.io CDN -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
